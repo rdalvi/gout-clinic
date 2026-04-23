@@ -1,0 +1,415 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>GoutCare — Virtual Gout Clinic</title>
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+  <!-- NAV -->
+  <nav id="navbar">
+    <div class="nav-inner">
+      <a href="#hero" class="logo">
+        <span class="logo-icon">&#9670;</span>
+        GoutCare
+      </a>
+      <button class="hamburger" id="hamburger" aria-label="Toggle menu">
+        <span></span><span></span><span></span>
+      </button>
+      <ul class="nav-links" id="nav-links">
+        <li><a href="#about">About Gout</a></li>
+        <li><a href="#services">Services</a></li>
+        <li><a href="#how-it-works">How It Works</a></li>
+        <li><a href="#faq">FAQ</a></li>
+        <li><a href="#book" class="btn btn-sm">Book Appointment</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- HERO -->
+  <section id="hero">
+    <div class="hero-content">
+      <span class="badge">Virtual Rheumatology Care</span>
+      <h1>Expert Gout Treatment,<br/>From Your Home</h1>
+      <p class="hero-sub">Connect with board-certified rheumatologists specializing in gout management. Fast diagnosis, personalized treatment plans, and ongoing monitoring — all online.</p>
+      <div class="hero-cta">
+        <a href="#book" class="btn btn-primary">Book Free Consultation</a>
+        <a href="#how-it-works" class="btn btn-outline">How It Works</a>
+      </div>
+      <div class="hero-stats">
+        <div class="stat">
+          <span class="stat-num">4,800+</span>
+          <span class="stat-label">Patients Treated</span>
+        </div>
+        <div class="stat-divider"></div>
+        <div class="stat">
+          <span class="stat-num">48 hrs</span>
+          <span class="stat-label">Avg. Response Time</span>
+        </div>
+        <div class="stat-divider"></div>
+        <div class="stat">
+          <span class="stat-num">92%</span>
+          <span class="stat-label">Flare Reduction</span>
+        </div>
+      </div>
+    </div>
+    <div class="hero-visual">
+      <div class="hero-card">
+        <div class="card-header">
+          <div class="avatar"></div>
+          <div>
+            <strong>Dr. Sarah Mitchell, MD</strong>
+            <span>Rheumatologist &bull; 14 yrs exp.</span>
+          </div>
+        </div>
+        <div class="card-body">
+          <div class="pill-tag">Gout &amp; Hyperuricemia</div>
+          <div class="pill-tag">Joint Inflammation</div>
+          <div class="pill-tag">Uric Acid Management</div>
+        </div>
+        <div class="card-footer">
+          <span class="dot green"></span> Available Today
+          <a href="#book" class="btn btn-sm" style="margin-left:auto">Schedule</a>
+        </div>
+      </div>
+      <div class="floating-badge badge-top">
+        <span>&#10003;</span> Covered by most insurers
+      </div>
+      <div class="floating-badge badge-bottom">
+        <span>&#128100;</span> 200+ 5-star reviews
+      </div>
+    </div>
+  </section>
+
+  <!-- ABOUT GOUT -->
+  <section id="about">
+    <div class="section-inner">
+      <div class="section-label">What Is Gout?</div>
+      <h2>Understanding Your Condition</h2>
+      <p class="section-sub">Gout is the most common form of inflammatory arthritis, affecting over 9 million Americans. Early and proper treatment prevents long-term joint damage.</p>
+      <div class="about-grid">
+        <div class="about-card">
+          <div class="icon-wrap">&#128165;</div>
+          <h3>Sudden Flares</h3>
+          <p>Gout attacks strike suddenly — often at night — causing intense pain, swelling, and redness, most commonly in the big toe, ankle, or knee.</p>
+        </div>
+        <div class="about-card">
+          <div class="icon-wrap">&#129504;</div>
+          <h3>Root Cause</h3>
+          <p>Elevated uric acid (hyperuricemia) causes crystals to form in joints. Diet, genetics, kidney function, and certain medications all play a role.</p>
+        </div>
+        <div class="about-card">
+          <div class="icon-wrap">&#128138;</div>
+          <h3>Manageable with Care</h3>
+          <p>With the right medication and lifestyle changes, most patients achieve full remission. Our team helps you get there — and stay there.</p>
+        </div>
+        <div class="about-card">
+          <div class="icon-wrap">&#9888;&#65039;</div>
+          <h3>Risks if Untreated</h3>
+          <p>Chronic gout leads to tophi (crystal deposits), permanent joint damage, and kidney stones. Don't wait for the next flare to seek care.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SERVICES -->
+  <section id="services">
+    <div class="section-inner">
+      <div class="section-label">What We Offer</div>
+      <h2>Comprehensive Virtual Care</h2>
+      <p class="section-sub">Everything you need to manage gout effectively — no waiting rooms, no travel, no hassle.</p>
+      <div class="services-grid">
+        <div class="service-card featured">
+          <div class="service-icon">&#128203;</div>
+          <h3>Initial Consultation</h3>
+          <p>A thorough 45-minute video visit with a rheumatologist. Review your history, symptoms, and lab results to confirm your diagnosis and start a treatment plan.</p>
+          <ul>
+            <li>Full medical history review</li>
+            <li>Lab order (uric acid, CBC, CMP)</li>
+            <li>Diagnosis confirmation</li>
+            <li>Immediate prescription if needed</li>
+          </ul>
+          <span class="price">From $149</span>
+        </div>
+        <div class="service-card">
+          <div class="service-icon">&#128200;</div>
+          <h3>Ongoing Management</h3>
+          <p>Monthly or quarterly check-ins to adjust your medication, review labs, and keep uric acid at target levels below 6 mg/dL.</p>
+          <ul>
+            <li>Medication titration</li>
+            <li>Lab review &amp; trending</li>
+            <li>Flare prevention strategy</li>
+          </ul>
+          <span class="price">From $79 / visit</span>
+        </div>
+        <div class="service-card">
+          <div class="service-icon">&#128299;</div>
+          <h3>Acute Flare Care</h3>
+          <p>Same-day or next-day urgent visits when a flare strikes. Get fast relief with anti-inflammatory prescriptions and a recovery plan.</p>
+          <ul>
+            <li>Same-day availability</li>
+            <li>NSAIDs, colchicine, steroids</li>
+            <li>72-hr follow-up included</li>
+          </ul>
+          <span class="price">From $99</span>
+        </div>
+        <div class="service-card">
+          <div class="service-icon">&#127789;</div>
+          <h3>Diet &amp; Lifestyle Coaching</h3>
+          <p>Work with a registered dietitian to build a gout-friendly eating plan. Practical, personalized guidance that fits your life.</p>
+          <ul>
+            <li>Personalized meal planning</li>
+            <li>Purine education</li>
+            <li>Alcohol &amp; hydration guidance</li>
+          </ul>
+          <span class="price">From $59 / session</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- HOW IT WORKS -->
+  <section id="how-it-works">
+    <div class="section-inner">
+      <div class="section-label">Process</div>
+      <h2>Care in Four Simple Steps</h2>
+      <p class="section-sub">Getting started takes less than five minutes. Here's how it works.</p>
+      <div class="steps">
+        <div class="step">
+          <div class="step-num">01</div>
+          <h3>Book Online</h3>
+          <p>Choose a service, pick a time that works for you, and complete a brief intake form about your symptoms and medical history.</p>
+        </div>
+        <div class="step-arrow">&#8594;</div>
+        <div class="step">
+          <div class="step-num">02</div>
+          <h3>Get Lab Work</h3>
+          <p>We send lab orders to a nearby Quest or LabCorp. Most results are back within 24 hours — no appointment needed.</p>
+        </div>
+        <div class="step-arrow">&#8594;</div>
+        <div class="step">
+          <div class="step-num">03</div>
+          <h3>Video Visit</h3>
+          <p>Meet your rheumatologist via secure video. Discuss results, get your diagnosis, and receive a complete treatment plan.</p>
+        </div>
+        <div class="step-arrow">&#8594;</div>
+        <div class="step">
+          <div class="step-num">04</div>
+          <h3>Ongoing Care</h3>
+          <p>Your care team monitors your progress. Prescriptions are sent directly to your pharmacy. Message us anytime between visits.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- TESTIMONIALS -->
+  <section id="testimonials">
+    <div class="section-inner">
+      <div class="section-label">Patient Stories</div>
+      <h2>Real People, Real Results</h2>
+      <div class="testimonial-grid">
+        <div class="testimonial-card">
+          <div class="stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+          <p>"After years of painful flares, GoutCare got my uric acid under 5 in three months. I haven't had a flare since. The video visits fit perfectly around my work schedule."</p>
+          <div class="testimonial-author">
+            <div class="t-avatar t1"></div>
+            <div>
+              <strong>Marcus T.</strong>
+              <span>Patient since 2023</span>
+            </div>
+          </div>
+        </div>
+        <div class="testimonial-card">
+          <div class="stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+          <p>"The team explained everything so clearly. I finally understand what triggers my flares and how to avoid them. The dietitian session alone was worth it."</p>
+          <div class="testimonial-author">
+            <div class="t-avatar t2"></div>
+            <div>
+              <strong>Linda K.</strong>
+              <span>Patient since 2022</span>
+            </div>
+          </div>
+        </div>
+        <div class="testimonial-card">
+          <div class="stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+          <p>"I had a flare on a Sunday morning. GoutCare had me on medication by noon. The same-day access is something I've never experienced with any other doctor."</p>
+          <div class="testimonial-author">
+            <div class="t-avatar t3"></div>
+            <div>
+              <strong>James R.</strong>
+              <span>Patient since 2024</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq">
+    <div class="section-inner">
+      <div class="section-label">FAQs</div>
+      <h2>Common Questions</h2>
+      <div class="faq-list">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">
+            Is virtual care appropriate for gout?
+            <span class="faq-icon">+</span>
+          </button>
+          <div class="faq-a">
+            <p>Yes. Gout is one of the most effectively managed conditions via telemedicine. Diagnosis relies heavily on patient history, symptoms, and lab values — all reviewable online. Physical joint examination is rarely required to confirm gout and start treatment.</p>
+          </div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">
+            Do you accept insurance?
+            <span class="faq-icon">+</span>
+          </button>
+          <div class="faq-a">
+            <p>We accept most major commercial insurance plans including Blue Cross Blue Shield, Aetna, Cigna, and United Healthcare. We also offer transparent self-pay pricing for patients without coverage. HSA and FSA accounts are accepted.</p>
+          </div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">
+            What states do you operate in?
+            <span class="faq-icon">+</span>
+          </button>
+          <div class="faq-a">
+            <p>We currently serve patients in California, New York, Texas, Florida, Illinois, Pennsylvania, Ohio, Georgia, North Carolina, and Michigan. We are actively expanding to additional states — enter your email on the booking form to be notified when we launch in your state.</p>
+          </div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">
+            Can you prescribe medication?
+            <span class="faq-icon">+</span>
+          </button>
+          <div class="faq-a">
+            <p>Yes. Our licensed rheumatologists can prescribe all standard gout medications including allopurinol, febuxostat, colchicine, indomethacin, and prednisone. Prescriptions are sent directly to your preferred pharmacy, including mail-order pharmacies.</p>
+          </div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">
+            How quickly can I be seen?
+            <span class="faq-icon">+</span>
+          </button>
+          <div class="faq-a">
+            <p>Routine consultations are typically available within 2–3 business days. For acute flare appointments, we offer same-day or next-day availability on most days. Emergency messaging support is available 24/7 for established patients.</p>
+          </div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">
+            What technology do I need?
+            <span class="faq-icon">+</span>
+          </button>
+          <div class="faq-a">
+            <p>All you need is a smartphone, tablet, or computer with a camera and microphone, and a stable internet connection. We use a HIPAA-compliant video platform — no special downloads required. We'll send you a secure link before your visit.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- BOOKING -->
+  <section id="book">
+    <div class="section-inner book-inner">
+      <div class="book-text">
+        <div class="section-label">Get Started</div>
+        <h2>Book Your Free Consultation</h2>
+        <p>Your first 15-minute intro call with a care coordinator is completely free. We'll answer your questions and help you choose the right plan.</p>
+        <ul class="book-benefits">
+          <li><span>&#10003;</span> No commitment required</li>
+          <li><span>&#10003;</span> Same-week availability</li>
+          <li><span>&#10003;</span> HIPAA-secure platform</li>
+          <li><span>&#10003;</span> Covered by most insurance</li>
+        </ul>
+      </div>
+      <form class="book-form" id="booking-form" novalidate>
+        <div class="form-row">
+          <div class="form-group">
+            <label for="first-name">First Name</label>
+            <input type="text" id="first-name" placeholder="Jane" required />
+          </div>
+          <div class="form-group">
+            <label for="last-name">Last Name</label>
+            <input type="text" id="last-name" placeholder="Smith" required />
+          </div>
+        </div>
+        <div class="form-group">
+          <label for="email">Email Address</label>
+          <input type="email" id="email" placeholder="jane@example.com" required />
+        </div>
+        <div class="form-group">
+          <label for="phone">Phone Number</label>
+          <input type="tel" id="phone" placeholder="(555) 000-0000" />
+        </div>
+        <div class="form-group">
+          <label for="service">Service Interested In</label>
+          <select id="service">
+            <option value="">Select a service…</option>
+            <option>Initial Consultation</option>
+            <option>Acute Flare Care</option>
+            <option>Ongoing Management</option>
+            <option>Diet &amp; Lifestyle Coaching</option>
+          </select>
+        </div>
+        <div class="form-group">
+          <label for="message">Tell us about your symptoms (optional)</label>
+          <textarea id="message" rows="3" placeholder="How long have you had gout? Which joints are affected?"></textarea>
+        </div>
+        <button type="submit" class="btn btn-primary btn-full">Request Appointment</button>
+        <p class="form-note">We'll contact you within one business day to confirm your time.</p>
+        <div id="form-success" class="form-success" hidden>
+          &#10003; Request received! We'll be in touch within one business day.
+        </div>
+      </form>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="footer-inner">
+      <div class="footer-brand">
+        <a href="#hero" class="logo">
+          <span class="logo-icon">&#9670;</span>
+          GoutCare
+        </a>
+        <p>Expert virtual rheumatology care for gout and hyperuricemia.</p>
+      </div>
+      <div class="footer-links">
+        <div class="footer-col">
+          <strong>Services</strong>
+          <a href="#services">Initial Consultation</a>
+          <a href="#services">Acute Flare Care</a>
+          <a href="#services">Ongoing Management</a>
+          <a href="#services">Diet Coaching</a>
+        </div>
+        <div class="footer-col">
+          <strong>Company</strong>
+          <a href="#">About Us</a>
+          <a href="#">Our Doctors</a>
+          <a href="#">Blog</a>
+          <a href="#">Careers</a>
+        </div>
+        <div class="footer-col">
+          <strong>Support</strong>
+          <a href="#faq">FAQ</a>
+          <a href="#">Contact Us</a>
+          <a href="#">Privacy Policy</a>
+          <a href="#">Terms of Service</a>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>&copy; 2026 GoutCare Inc. All rights reserved. For medical emergencies, call 911.</p>
+      <p class="disclaimer">GoutCare is not a substitute for emergency care. Consult a physician for serious medical conditions.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
